@@ -1,0 +1,35 @@
+1. Adding a Dynamic columns and rows to list : 
+
+
+DataTable myColumnDataTable = new DataTable();
+ DataTable myRowDataTable = new DataTable();
+                myColumnDataTable = reportDataDataTable;
+                 myRowDataTable = ColumnsDataTable;
+                 List<string> DynamicColumnNames = new List<string>();
+                 int count = 1;
+                 foreach (DataColumn column in myColumnDataTable.Columns)
+                 {
+                     if (count <= 4)
+                     {
+                         DynamicColumnNames.Add((string)column.ToString));
+                         count++;
+                     }
+                 }
+                 foreach (DataRow row in myRowDataTable.Rows)
+                 {
+                     DynamicColumnNames.Add((string)row["Questionalias"].ToString());
+                 }
+                   columnNames = new List<string>(DynamicColumnNames.ToList());
+
+
+2. Query to get count of tables ,functions and procedures:
+
+--Count from POC environment
+
+select count(*) as TablesCount from sys.tables   --115
+SELECT COUNT(*) AS PROCEDURE_COUNT FROM INFORMATION_SCHEMA.ROUTINES WHERE ROUTINE_TYPE = 'PROCEDURE'  --210
+  SELECT COUNT(*) AS FUNCTION_COUNT FROM INFORMATION_SCHEMA.ROUTINES WHERE ROUTINE_TYPE = 'FUNCTION' --43
+  SELECT COUNT(*) AS VIEW_COUNT FROM INFORMATION_SCHEMA.VIEWS  --2
+  Select name,type from sysobjects where type='TR'
+--  name	type
+--TG_RefPContacts_NetworkUserID	TR
