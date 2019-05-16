@@ -1,3 +1,14 @@
+About MRT:
+
+
+MRT application includes specific features such as  alerts, Discussions,email,Interactive map,SSIS
+It also enables Enable ACE Internal/External users to redirect from Enterprise Party Information application to MRT application through SSO.
+third party vendors - AXCO ,MAX , 
+service oriented architecture
+Basic functionaalite -Insurance directory
+write and maintain multinational business
+Internal(Chubb)  external(AXCO ,MAX ,) data
+
 1. Adding a Dynamic columns and rows to list : 
 
 
