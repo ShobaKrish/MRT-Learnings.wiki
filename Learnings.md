@@ -44,3 +44,8 @@ SELECT COUNT(*) AS PROCEDURE_COUNT FROM INFORMATION_SCHEMA.ROUTINES WHERE ROUTIN
   Select name,type from sysobjects where type='TR'
 --  name	type
 --TG_RefPContacts_NetworkUserID	TR
+
+
+3. SELECT SUBSTRING('SQL Tutorial', 1, 6) 
+   SELECT CHARINDEX('t', 'Customer')
+   SELECT CHARINDEX('mer', 'Customer' )
